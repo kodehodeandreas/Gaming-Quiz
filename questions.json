@@ -1,0 +1,1119 @@
+{
+  "questions": [
+    {
+      "question": "What is the largest planet in our solar system?",
+      "options": ["Earth", "Mars", "Jupiter", "Saturn"],
+      "answer": "Jupiter"
+    },
+    {
+      "question": "In what year was the first PlayStation console released?",
+      "options": ["1992", "1994", "1996", "1998"],
+      "answer": "1994"
+    },
+    {
+      "question": "Who directed the movie 'Inception'?",
+      "options": [
+        "Christopher Nolan",
+        "Steven Spielberg",
+        "James Cameron",
+        "Ridley Scott"
+      ],
+      "answer": "Christopher Nolan"
+    },
+    {
+      "question": "Which video game features a character named Master Chief?",
+      "options": ["Halo", "Call of Duty", "Destiny", "Gears of War"],
+      "answer": "Halo"
+    },
+    {
+      "question": "What is the smallest prime number?",
+      "options": ["0", "1", "2", "3"],
+      "answer": "2"
+    },
+    {
+      "question": "Which company developed the game 'The Witcher 3: Wild Hunt'?",
+      "options": ["CD Projekt Red", "Ubisoft", "Bethesda", "BioWare"],
+      "answer": "CD Projekt Red"
+    },
+    {
+      "question": "What is the chemical symbol for gold?",
+      "options": ["Gu", "Au", "Al", "Gd"],
+      "answer": "Au"
+    },
+    {
+      "question": "In which film series would you find the character 'Snape'?",
+      "options": [
+        "Pirates of the Caribbean",
+        "Lord of the Rings",
+        "Harry Potter",
+        "Star Wars"
+      ],
+      "answer": "Harry Potter"
+    },
+    {
+      "question": "Which game studio created 'Fortnite'?",
+      "options": ["Epic Games", "Activision", "EA", "Valve"],
+      "answer": "Epic Games"
+    },
+    {
+      "question": "What is the name of the galaxy that contains our Solar System?",
+      "options": [
+        "Andromeda Galaxy",
+        "Whirlpool Galaxy",
+        "Milky Way Galaxy",
+        "Sombrero Galaxy"
+      ],
+      "answer": "Milky Way Galaxy"
+    },
+    {
+      "question": "Who played the character 'Neo' in The Matrix?",
+      "options": [
+        "Keanu Reeves",
+        "Ken Lavine",
+        "Tom Cruise",
+        "Leonardo DiCaprio"
+      ],
+      "answer": "Keanu Reeves"
+    },
+    {
+      "question": "Which game do you play as Logan?",
+      "options": ["Uncharted", "Splinter Cell", "Thief", "Syphon Filter"],
+      "answer": "Syphon Filter"
+    },
+    {
+      "question": "Which console did Nintendo release after the GameCube?",
+      "options": ["Wii", "Wii U", "Switch", "DS"],
+      "answer": "Wii"
+    },
+    {
+      "question": "What year was the first 'Iron Man' movie released, launching the MCU?",
+      "options": ["2006", "2007", "2008", "2009"],
+      "answer": "2008"
+    },
+    {
+      "question": "What is the hardest natural substance on Earth?",
+      "options": ["Diamond", "Steel", "Titanium", "Quartz"],
+      "answer": "Diamond"
+    },
+    {
+      "question": "In which game do players compete in a battle royale on the island of Erangel?",
+      "options": ["PUBG", "Apex Legends", "Warzone", "Fortnite"],
+      "answer": "PUBG"
+    },
+    {
+      "question": "Which planet is known as the 'Red Planet'?",
+      "options": ["Venus", "Mars", "Jupiter", "Mercury"],
+      "answer": "Mars"
+    },
+    {
+      "question": "Who voices Mario in the 2023 'The Super Mario Bros. Movie'?",
+      "options": ["Chris Hatt", "Jack Black", "Chris Pratt", "Ryan Reynolds"],
+      "answer": "Chris Pratt"
+    },
+    {
+      "question": "Which game introduced the character 'Geralt of Rivia'?",
+      "options": [
+        "Dragons Dogma 2",
+        "The Witcher",
+        "The Witcher 3: The Wild Hunt",
+        "Cyberpunk 2077"
+      ],
+      "answer": "The Witcher"
+    },
+    {
+      "question": "What was the first feature-length animated film ever released?",
+      "options": [
+        "Snow White and the Seven Dwarfs",
+        "Bambi",
+        "Fantasia",
+        "Dumbo"
+      ],
+      "answer": "Snow White and the Seven Dwarfs"
+    },
+    {
+      "question": "In Red Dead Redemption 2, what is the name of the main protagonist?",
+      "options": [
+        "John Marston",
+        "Arthur Morgan",
+        "Dutch van der Linde",
+        "Sadie Adler"
+      ],
+      "answer": "Arthur Morgan"
+    },
+    {
+      "question": "What city is Cyberpunk 2077 set in?",
+      "options": ["Neo Tokyo", "Night City", "Los Santos", "New Vegas"],
+      "answer": "Night City"
+    },
+    {
+      "question": "Which historical period is Assassin's Creed: Shadows set in?",
+      "options": [
+        "Feudal Japan",
+        "Ancient Egypt",
+        "Viking Age",
+        "Renaissance Italy"
+      ],
+      "answer": "Feudal Japan"
+    },
+    {
+      "question": "Dune: Awakening is set on which desert planet?",
+      "options": ["Arrakis", "Tatooine", "Pandora", "Krypton"],
+      "answer": "Arrakis"
+    },
+    {
+      "question": "What is the name of the main character in Metal Gear Solid?",
+      "options": ["Solid Snake", "Big Boss", "Liquid Snake", "Raiden"],
+      "answer": "Solid Snake"
+    },
+    {
+      "question": "Who painted the Mona Lisa?",
+      "options": ["Michelangelo", "Leonardo da Vinci", "Raphael", "Donatello"],
+      "answer": "Leonardo da Vinci"
+    },
+    {
+      "question": "What is the official language of Brazil?",
+      "options": ["Spanish", "Portuguese", "English", "French"],
+      "answer": "Portuguese"
+    },
+    {
+      "question": "Which TV series features the character Walter White?",
+      "options": [
+        "Breaking Bad",
+        "Breaking Bread",
+        "Break Dancing",
+        "The Break-up"
+      ],
+      "answer": "Breaking Bad"
+    },
+    {
+      "question": "Which country is known as the Land of the Rising Sun?",
+      "options": ["China", "Japan", "Thailand", "South Korea"],
+      "answer": "Japan"
+    },
+    {
+      "question": "Who wrote the novel '1984'?",
+      "options": [
+        "George Orwell",
+        "Aldous Huxley",
+        "J.R.R. Tolkien",
+        "Ray Bradbury"
+      ],
+      "answer": "George Orwell"
+    },
+    {
+      "question": "Who is the first main character in the Assassin’s Creed series?",
+      "options": [
+        "Altair Ibn-La'Ahad",
+        "Ezio Auditore",
+        "Connor Kenway",
+        "Bayek"
+      ],
+      "answer": "Altair Ibn-La'Ahad"
+    },
+    {
+      "question": "In which game is the character Edward Kenway the main character?",
+      "options": [
+        "Assassin’s Creed III",
+        "Assassin’s Creed IV: Black Flag",
+        "Assassin’s Creed: Rogue",
+        "Assassin’s Creed: Syndicate"
+      ],
+      "answer": "Assassin’s Creed IV: Black Flag"
+    },
+    {
+      "question": "What is the name of the organization in conflict with the Assassins?",
+      "options": [
+        "The Templars",
+        "The Knights Tempel",
+        "The Order of the Ancients",
+        "The Order of the Assassins"
+      ],
+      "answer": "The Templars"
+    },
+    {
+      "question": "In what year was the first Tomb Raider game released?",
+      "options": ["1997", "1996", "1998", "1995"],
+      "answer": "1996"
+    },
+    {
+      "question": "What is the name of the main character in the Tomb Raider series?",
+      "options": [
+        "Lara Croft",
+        "Angelina Joile",
+        "Lauren Croft",
+        "Laura Redfield"
+      ],
+      "answer": "Lara Croft"
+    },
+    {
+      "question": "In which game is Lara Croft's origin story introduced?",
+      "options": [
+        "Tomb Raider III",
+        "Tomb Raider: Legend",
+        "Tomb Raider: Underworld",
+        "Tomb Raider: (2013)"
+      ],
+      "answer": "Tomb Raider (2013)"
+    },
+    {
+      "question": "Who is the main villain in The Witcher 3: The Wild Hunt?",
+      "options": ["Zirael", "Vesemir", "The Wild Hunt", "Djikstra"],
+      "answer": "The Wild Hunt"
+    },
+    {
+      "question": "In which game is Harley Quinn introduced as a playable character?",
+      "options": [
+        "Batman: Arkham Asylum",
+        "Batman: Arkham City",
+        "Batman: Arkham Origins",
+        "Batman: Arkham Knight"
+      ],
+      "answer": "Batman: Arkham City"
+    },
+    {
+      "question": "What is the name of Batman's headquarters?",
+      "options": ["Batcave", "Batfortress", "Batbunker", "Bathive"],
+      "answer": "Batcave"
+    },
+    {
+      "question": "Which house does the main character belong to in Hogwarts Legacy?",
+      "options": [
+        "Gryffindor",
+        "Hufflepuff",
+        "A customizable character",
+        "Slytherin"
+      ],
+      "answer": "A customizable character"
+    },
+    {
+      "question": "What is true about Solid Snake in the Metal Gear series?",
+      "options": [
+        "Is a clone",
+        "Hates dogs",
+        "Also known as Big Boss",
+        "Is the father of Naked Snake"
+      ],
+      "answer": "Is a clone"
+    },
+    {
+      "question": "What is the name of the main character in Days Gone?",
+      "options": ["John St. Deacon", "Deacon St. John", "Boozer", "Beacon Man"],
+      "answer": "Deacon St. John"
+    },
+    {
+      "question": "In Dragon’s Dogma 2, which class can the player start as?",
+      "options": ["Fighter", "Healer", "Strider", "Pawn"],
+      "answer": "Fighter"
+    },
+    {
+      "question": "In which year was The Witcher 3: Wild Hunt released?",
+      "options": ["2013", "2014", "2015", "2016"],
+      "answer": "2015"
+    },
+    {
+      "question": "Who is the main character in the Mass Effect trilogy?",
+      "options": [
+        "Joker",
+        "Commander Miles",
+        "Jack Ryder",
+        "Commander Shepard"
+      ],
+      "answer": "Commander Shepard"
+    },
+    {
+      "question": "In Resident Evil 4, who is Leon S. Kennedy assigned to rescue?",
+      "options": [
+        "Ashley Williams",
+        "Claire Redfield",
+        "Ada Wong",
+        "Ashley Graham"
+      ],
+      "answer": "Ashley Graham"
+    },
+    {
+      "question": "In which year was GTA V released?",
+      "options": ["2011", "2013", "2015", "2017"],
+      "answer": "2013"
+    },
+    {
+      "question": "Who voices the Joker in the Batman: Arkham Knight?",
+      "options": ["Mark Hamill", "Troy Baker", "Jared Leto", "Mark Kneer"],
+      "answer": "Mark Hamill"
+    },
+    {
+      "question": "What is the name of the mountain region in Assassin’s Creed: Valhalla?",
+      "options": ["Norfolk", "Ravensthorpe", "Denmark", "Norway"],
+      "answer": "Norway"
+    },
+    {
+      "question": "In Hogwarts Legacy, which spell is the first you can learn?",
+      "options": ["Confringo", "Avekadava", "Lumos", "Repulso"],
+      "answer": "Welsh Green"
+    },
+    {
+      "question": "Who released the album '25' in 2015?",
+      "options": ["Adele", "Taylor Swift", "Beyoncé", "Lady Gaga"],
+      "answer": "Adele"
+    },
+    {
+      "question": "Which band released 'Viva la Vega(Live at Vega)'?",
+      "options": ["Coldplay", "Kaizers Orchestra", "Radiohead", "Muse"],
+      "answer": "Coldplay"
+    },
+    {
+      "question": "Who won the Grammy for Album of the Year in 2020?",
+      "options": ["Billie Eilish", "Taylor Swift", "Lizzo", "Harry Styles"],
+      "answer": "Billie Eilish"
+    },
+    {
+      "question": "In GTA: San Andreas, which city is based on Los Angeles?",
+      "options": ["Los Santos", "San Fierro", "Las Venturas", "Liberty City"],
+      "answer": "Los Santos"
+    },
+    {
+      "question": "In Mass Effect 2, who is the leader of Cerberus?",
+      "options": [
+        "Saren Arterius",
+        "Illusive Man",
+        "Sovereign",
+        " Councelor Anderson"
+      ],
+      "answer": "Illusive Man"
+    },
+    {
+      "question": "Which series is KITT one of the main characters?",
+      "options": ["KITTYKAT", "Hills House", "Knight Rider", "Mr. Robot"],
+      "answer": "Knight Rider"
+    },
+    {
+      "question": "Who is the main villain in Resident Evil 2 Remake?",
+      "options": [
+        "Alberto Wesker",
+        "Nemesis",
+        "Osmund Saddler",
+        "William Birkin"
+      ],
+      "answer": "William Birkin"
+    },
+    {
+      "question": "Which console launched Tomb Raider: Legend first?",
+      "options": ["PlayStation 3", "Xbox", "GameCube", "Playstation 2"],
+      "answer": "PlayStation 2"
+    },
+    {
+      "question": "In Metal Gear Solid 3, who voices Naked Snake?",
+      "options": [
+        "David Hayter",
+        "Kiefer Sutherland",
+        "Troy Baker",
+        "Nolan North"
+      ],
+      "answer": "David Hayter"
+    },
+    {
+      "question": "Who released the album '1989' in 2014?",
+      "options": ["Adele", "Taylor Swift", "Kanye West", "Beyoncé"],
+      "answer": "Taylor Swift"
+    },
+    {
+      "question": "In which year was Assassin’s Creed Odyssey released?",
+      "options": ["2017", "2018", "2019", "2020"],
+      "answer": "2018"
+    },
+    {
+      "question": "Which organization fights against the Illuminati in Assassin’s Creed: Rogue?",
+      "options": [
+        "Templars",
+        "The Rouges",
+        "Knights of the Rouge Ones",
+        "Order of the Rouge"
+      ],
+      "answer": "Templars"
+    },
+    {
+      "question": "In Dragon’s Dogma 2, which race can the player choose as a character?",
+      "options": ["Succubus", "Human", "Dwarf", "Orc"],
+      "answer": "Human"
+    },
+    {
+      "question": "Who voices Geralt in The Witcher 3?",
+      "options": ["Henry Cavill", "Doug Cockle", "Troy Baker", "David Hayter"],
+      "answer": "Doug Cockle"
+    },
+    {
+      "question": "In Hogwarts Legacy, which magical skill is associated with the spell 'Expelliarmus'?",
+      "options": ["Unlock", "Disarm", "Shield", "Death"],
+      "answer": "Disarm"
+    },
+    {
+      "question": "In which year was the Mass Effect trilogy completed with the release of Mass Effect 3?",
+      "options": ["2011", "2012", "2013", "2014"],
+      "answer": "2012"
+    },
+    {
+      "question": "In GTA IV, who is Niko Bellic’s cousin?",
+      "options": ["Kirk", "Vito", "Tommy", "Roman"],
+      "answer": "Roman"
+    },
+    {
+      "question": "Who sang the hit song 'Blinding Lights' in 2019?",
+      "options": ["The Weeknd", "Bruno Mars", "Post Malone", "Ed Sheeran"],
+      "answer": "The Weeknd"
+    },
+    {
+      "question": "Who released the album 'Future Nostalgia' in 2020?",
+      "options": ["Adele", "Billie Eilish", "Dua Lipa", "Ariana Grande"],
+      "answer": "Dua Lipa"
+    },
+    {
+      "question": "Which sidekick accompanies Batman in Arkham City?",
+      "options": ["Robin", "Nightwing", "Batgirl", "All of them"],
+      "answer": "All of them"
+    },
+    {
+      "question": "Which villain escapes from Arkham Asylum and returns in Arkham Knight?",
+      "options": ["Scarecrow", "Sandman", "Lex Luthor", "Two-Face"],
+      "answer": "Scarecrow"
+    },
+    {
+      "question": "In Assassin’s Creed Unity, which city is the setting?",
+      "options": ["Dublin", "Paris", "London", "Rome"],
+      "answer": "Paris"
+    },
+    {
+      "question": "When was The Witcher 3: Blood and Wine DLC released?",
+      "options": ["2015", "2016", "2017", "2018"],
+      "answer": "2016"
+    },
+    {
+      "question": "Who voices the Joker in Batman: Arkham Origins?",
+      "options": ["Troy Baker", "Kevin Conroy", "Heath Ledger", "Mark Hammil"],
+      "answer": "Troy Baker"
+    },
+    {
+      "question": "Who sang 'Bad Guy' in 2019?",
+      "options": ["Billie Eilish", "Ariana Grande", "Dua Lipa", "Taylor Swift"],
+      "answer": "Billie Eilish"
+    },
+    {
+      "question": "What is the name of the main city in Dragon’s Dogma 2?",
+      "options": ["Gransys", "Novigrad", "Midgard", "Dogma"],
+      "answer": "Gransys"
+    },
+    {
+      "question": "In Resident Evil 5, who is playable alongside Chris Redfield?",
+      "options": [
+        "Leon S Kennedy",
+        "Sheva Alomar",
+        "Jill Valentine",
+        "Claire Redfield"
+      ],
+      "answer": "Sheva Alomar"
+    },
+    {
+      "question": "In Tomb Raider (2013), what is the name of the main antagonist?",
+      "options": ["Mathias Vogel", "Lord Croft", "Amanda Evert", "Natla"],
+      "answer": "Mathias Vogel"
+    },
+    {
+      "question": "Who is known for 'Sound of Silence' ?",
+      "options": [
+        "Johnny Doe",
+        "My Chemical Romance",
+        "Simon & Garfunkle",
+        "Green Day"
+      ],
+      "answer": "Simon & Garfunkle"
+    },
+    {
+      "question": "Who sang 'Shape of You' in 2017?",
+      "options": ["Ed Sheeran", "Justin Bieber", "Shawn Mendes", "The Weeknd"],
+      "answer": "Ed Sheeran"
+    },
+    {
+      "question": "In Mass Effect, who is the Asari of the these characters?",
+      "options": [
+        "Liara T’Soni",
+        "Tali’Zorah",
+        "Ashley Williams",
+        "Garrus Vakarian"
+      ],
+      "answer": "Liara T’Soni"
+    },
+    {
+      "question": "What is the name of the vampire villain in Resident Evil Village?",
+      "options": ["Lady Wong", "Albert Wesker", "Nemesis", "Lady Dimitrescu"],
+      "answer": "Lady Dimitrescu"
+    },
+    {
+      "question": "In which year was Days Gone released?",
+      "options": ["2018", "2019", "2020", "2021"],
+      "answer": "2019"
+    },
+    {
+      "question": "Which music festival has been held annually in Roskilde, Denmark from 2000–2025?",
+      "options": [
+        "Roskilde Festival",
+        "Coachella Festival",
+        "Danske Festen",
+        "Lollapalooza"
+      ],
+      "answer": "Roskilde Festival"
+    },
+    {
+      "question": "When was Tomb Raider: Legend released?",
+      "options": ["2015", "2006", "2004", "2003"],
+      "answer": "2006"
+    },
+    {
+      "question": "In Metal Gear Solid V: The Phantom Pain, who is the main villain?",
+      "options": ["Hal Huey", "Skull Face", "Code talker", "Ocelot"],
+      "answer": "Skull Face"
+    },
+    {
+      "question": "In The Witcher 3, where does Blood & Wine take place?",
+      "options": ["Novigrad", "Toussaint", "Kaer Trolde", "Vizima"],
+      "answer": "Toussaint"
+    },
+    {
+      "question": "Which Assassin’s Creed game features an African protagonist named Bayek?",
+      "options": [
+        "Assassin’s Creed Origins",
+        "Assassin’s Creed Odyssey",
+        "Assassin’s Creed III",
+        "Assassin’s Creed Rogue"
+      ],
+      "answer": "Assassin’s Creed Origins"
+    },
+    {
+      "question": "In Metal Gear Solid, what is the name of the FOXHOUND member who wears a gassmask?",
+      "options": [
+        "Liquid Snake",
+        "Revolver Ocelot",
+        "Psycho Mantis",
+        "Sniper Wolf"
+      ],
+      "answer": "Pshyco Mantis"
+    },
+    {
+      "question": "Which European capital is home to the Atomium, a famous modernist landmark?",
+      "options": ["Munich", "Brussels", "Paris", "Amsterdam"],
+      "answer": "Brussels"
+    },
+    {
+      "question": "In Resident Evil 2, what is the primary location?",
+      "options": [
+        "Raccoon City Police Department",
+        "Baker Resident",
+        "Umbrella Tower",
+        "Wesker Resident"
+      ],
+      "answer": "Raccoon City Police Department"
+    },
+    {
+      "question": "Which music artist released the concept album 'To Pimp a Butterfly' in 2015?",
+      "options": ["Kendrick Lamar", "J. Cole", "Drake", "Childish Gambino"],
+      "answer": "Kendrick Lamar"
+    },
+    {
+      "question": "In Horizon Zero Dawn, what is the name of the main protagonist?",
+      "options": ["Ciri", "Lara", "Aloy", "Liara"],
+      "answer": "Aloy"
+    },
+    {
+      "question": "Which Tomb Raider game introduced the grappling hook as a primary tool?",
+      "options": [
+        "Tomb Raider (2013)",
+        "Tomb Raider: Legend",
+        "Tomb Raider: Underworld",
+        "Tomb Raider: Anniversary"
+      ],
+      "answer": "Tomb Raider (2013)"
+    },
+    {
+      "question": "Which country has the most time zones in the world?",
+      "options": ["Ecuator", "Russia", "USA", "France"],
+      "answer": "France"
+    },
+    {
+      "question": "Which actor has the most entries when it comes to voicing Batman?",
+      "options": [
+        "Michael Keaton",
+        "Christian Bale",
+        "Kevin Conroy",
+        "Troy Baker"
+      ],
+      "answer": "Kevin Conroy"
+    },
+    {
+      "question": "What is the capital of Bhutan?",
+      "options": ["Kyoto", "Thimphu", "Dhaka", "Vientiane"],
+      "answer": "Thimphu"
+    },
+    {
+      "question": "In Final Fantasy VII, what is the name of Cloud’s home town?",
+      "options": ["Nibelheim", "Midgar", "Kalm", "Wutai"],
+      "answer": "Nibelheim"
+    },
+    {
+      "question": "Which artist released the album 'Melodrama' in 2017?",
+      "options": ["Harry Styles", "Lorde", "Taylor Swift", "Adele"],
+      "answer": "Lorde"
+    },
+    {
+      "question": "Which GTA game introduced the character Niko Bellic?",
+      "options": ["GTA 2", "GTA IV", "GTA III", "GTA: San Andreas"],
+      "answer": "GTA IV"
+    },
+    {
+      "question": "In Mass Effect, which race is known for biotic abilities and being entirely female?",
+      "options": ["Asari", "Turian", "Krogan", "Quarian"],
+      "answer": "Asari"
+    },
+    {
+      "question": "Which continent is home to the Namib Desert?",
+      "options": ["Africa", "Australia", "Asia", "South America"],
+      "answer": "Africa"
+    },
+    {
+      "question": "In Resident Evil 4, what is the name of the cult controlling the villagers?",
+      "options": [
+        "Los Illuminados",
+        "Umbrella Corporation",
+        "Tricellos",
+        "Umbrellos"
+      ],
+      "answer": "Los Illuminados"
+    },
+    {
+      "question": "Which pop singer released the album '1989' in 2014?",
+      "options": ["Taylor Swift", "Katy Perry", "Lady Gaga", "Adele"],
+      "answer": "Taylor Swift"
+    },
+    {
+      "question": "In Horizon Forbidden West, what is the name of the deadly flying machines?",
+      "options": ["Stormbirds", "Thunderjaws", "Sawtooths", "Glinthawks"],
+      "answer": "Stormbirds"
+    },
+    {
+      "question": "Which Japanese city was called Edo ?",
+      "options": ["Hiroshima", "Osaka", "Tokyo", "Kyoto"],
+      "answer": "Tokyo"
+    },
+    {
+      "question": "Who is the main antagonist in Arkham Knight?",
+      "options": ["Scarecrow", "Joker", "Riddler", "Penguin"],
+      "answer": "Scarecrow"
+    },
+    {
+      "question": "Which country is home to Mount Kilimanjaro?",
+      "options": ["Tarzania", "Tannzani", "Tanzaniano", "Tanzania"],
+      "answer": "Tanzania"
+    },
+    {
+      "question": "In Dragon’s Dogma, what is the term used for the magical companion that follows the player?",
+      "options": ["Servant", "Dragon Worshipper", "Pawn", "Guardian"],
+      "answer": "Pawn"
+    },
+    {
+      "question": "Which actor plays in the movie 'American Psycho'?",
+      "options": [
+        "Michael Caine",
+        "Johnny Depp",
+        "Christian Bale",
+        "Huge Jackman"
+      ],
+      "answer": "Christian Bale"
+    },
+    {
+      "question": "In Assassin’s Creed Syndicate, who leads the Rooks gang?",
+      "options": ["Jacob Frye", "Edward Frye", "Henry Frye", "Johnny Rook"],
+      "answer": "Jacob Frye"
+    },
+    {
+      "question": "Which European country is famous for its fjords?",
+      "options": ["Norway", "Sweden", "Finland", "Iceland"],
+      "answer": "Norway"
+    },
+    {
+      "question": "Which voice actor plays Joel in The Last Of Us?",
+      "options": ["Sam Witwer", "Troy Baker", "Nolan North", "Rahul Kohli"],
+      "answer": "Troy Baker"
+    },
+    {
+      "question": "Which game features a post-apocalyptic world with zombie-like creatures called 'Freakers'?",
+      "options": ["Day Z", "The Last of Us", "Resident Evil 5", "Days Gone"],
+      "answer": "Days Gone"
+    },
+    {
+      "question": "Which U.S. state has the most active volcanoes?",
+      "options": ["Nevada", "Hawaii", "Alaska", "Washington"],
+      "answer": "Alaska"
+    },
+    {
+      "question": "Which GTA game features the fictional version of Miami ?",
+      "options": ["GTA: Vice City", "GTA: San Andreas", "GTA IV", "GTA V"],
+      "answer": "GTA: Vice City"
+    },
+    {
+      "question": "Which pop artist released 'When We All Fall Asleep, Where Do We Go?' in 2019?",
+      "options": ["Billie Eilish", "Dua Lipa", "Ariana Grande", "Lorde"],
+      "answer": "Billie Eilish"
+    },
+    {
+      "question": "Which Assassin’s Creed game is set during the French Revolution?",
+      "options": [
+        "Assassin’s Creed III",
+        "Assassin’s Creed Syndicate",
+        "Assassin’s Creed Unity",
+        "Assassin’s Creed Origins"
+      ],
+      "answer": "Assassin’s Creed Unity"
+    },
+    {
+      "question": "In Metal Gear Solid V: The Phantom Pain, which character is known as Big Boss?",
+      "options": ["Skull Snake", "Liquid Snake", "Venom Snake", "Quiet Snake"],
+      "answer": "Venom Snake"
+    },
+    {
+      "question": "Which island country has the highest number of active volcanoes in the world?",
+      "options": ["Iceland", "Philippines", "Japan", "Indonesia"],
+      "answer": "Indonesia"
+    },
+    {
+      "question": "Which video game series features the Normandie?",
+      "options": ["Mass Effect", "Halo", "Destiny", "Gears of War"],
+      "answer": "Mass Effect"
+    },
+    {
+      "question": "Which city is known as the 'City of a Hundred Spires'?",
+      "options": ["Amsterdam", "Vienna", "Budapest", "Prague"],
+      "answer": "Prague"
+    },
+    {
+      "question": "In Resident Evil 7, what is the name of the plantation house where the game begins?",
+      "options": [
+        "Johnson's Estate",
+        "Umbrella Mansion",
+        "Baker Estate",
+        "Spencer Mansion"
+      ],
+      "answer": "Baker Estate"
+    },
+    {
+      "question": "Which country is both in Europe and Asia?",
+      "options": ["Turkey", "Greece", "Italy", "Russia"],
+      "answer": "Turkey"
+    },
+    {
+      "question": "Which pop artist released 'Anti' in 2016?",
+      "options": ["Mel B", "Beyoncé", "Adele", "Rihanna"],
+      "answer": "Rihanna"
+    },
+    {
+      "question": "Which city is the capital of New Zealand?",
+      "options": ["Dublin", "Auckland", "Wellington", "Hamilton"],
+      "answer": "Wellington"
+    },
+    {
+      "question": "In Horizon Zero Dawn, what is the name of the robotic dinosaur that resembles a T-Rex?",
+      "options": ["Deathjaw", "Stormjaw", "Thunderjaw", "Raptorjaw"],
+      "answer": "Thunderjaw"
+    },
+    {
+      "question": "Which country is the largest producer of coffee in the world?",
+      "options": ["Kongo", "Colombia", "Brazil", "Ethiopia"],
+      "answer": "Brazil"
+    },
+    {
+      "question": "Which video game features the city 'London'?",
+      "options": [
+        "Cyberpunk 2077",
+        "Watch Dogs: Legion",
+        "Deus Ex: Human Revolution",
+        "Blade Runner 2049"
+      ],
+      "answer": "Watch Dogs: Legion"
+    },
+    {
+      "question": "Which European capital is built on 14 islands and has over 50 bridges?",
+      "options": ["Stockholm", "Amsterdam", "Venice", "Copenhagen"],
+      "answer": "Stockholm"
+    },
+    {
+      "question": "Which artist released the album 'Chromatica' in 2020?",
+      "options": ["Chrome", "Lady Gaga", "Billie Eilish", "Ariana Grande"],
+      "answer": "Lady Gaga"
+    },
+    {
+      "question": "In Baldur’s Gate 3, what is the name of the parasite implanted in the player’s brain?",
+      "options": [
+        "Illithid Tadpole",
+        "Mindflayer Spore",
+        "Ceremorph Seed",
+        "Elder Brain Larva"
+      ],
+      "answer": "Illithid Tadpole"
+    },
+    {
+      "question": "Which companion in Baldur’s Gate 3 is a vampire spawn?",
+      "options": ["Astarion", "Raphael", "Lae’zel", "Wyll"],
+      "answer": "Astarion"
+    },
+    {
+      "question": "What is the name of the ancient god that Shadowheart serves?",
+      "options": ["Morgoth", "Selûne", "Mystra", "Shar"],
+      "answer": "Shar"
+    },
+    {
+      "question": "Which class does Karlach belong to when you first meet her?",
+      "options": ["Warlock", "Fighter", "Barbarian", "Rogue"],
+      "answer": "Barbarian"
+    },
+    {
+      "question": "What race is Lae’zel?",
+      "options": ["Githyanki", "Half-Orc", "Tiefling", "Drow"],
+      "answer": "Githyanki"
+    },
+    {
+      "question": "Who is the creator of the Mindflayers in Dungeons & Dragons lore?",
+      "options": ["Elder Brain", "Ilsensine", "The Absolute", "Bhaal"],
+      "answer": "Ilsensine"
+    },
+    {
+      "question": "What is inside Karlach’s chest?",
+      "options": [
+        "Infernal Engine",
+        "Hellfire Core",
+        "Avernus Heart",
+        "Soul Furnace"
+      ],
+      "answer": "Infernal Engine"
+    },
+    {
+      "question": "Which wizard companion once studied directly under the goddess Mystra?",
+      "options": ["Gale", "Wyll", "Astarion", "Minsc"],
+      "answer": "Gale"
+    },
+    {
+      "question": "What is the name of the psychedelic drug central in the Dune universe?",
+      "options": ["Braindance", "Spice", "Dunes", "Meth"],
+      "answer": "Spice"
+    },
+    {
+      "question": "What level does a character reach at the maximum in Baldur’s Gate 3?",
+      "options": ["6", "12", "18", "24"],
+      "answer": "12"
+    },
+    {
+      "question": "Who is the voice actor behind the companion Astarion?",
+      "options": [
+        "Neil Newbon",
+        "Brian Bowles",
+        "Matthew Mercer",
+        "Troy Baker"
+      ],
+      "answer": "Neil Newbon"
+    },
+    {
+      "question": "Which companion can make a pact with a devil named Mizora?",
+      "options": ["Astarion", "Lae’zel", "Wyll", "Karlach"],
+      "answer": "Wyll"
+    },
+    {
+      "question": "What city does the final act of Baldur’s Gate 3 take place in?",
+      "options": ["City of Shadows", "Elturel", "Baldur's Gate", "Waterdeep"],
+      "answer": "Baldur's Gate"
+    },
+    {
+      "question": "What type of creature is ShadowFax from Lord of the Rings?",
+      "options": ["A Balrog", "A Nazghul", "A Wolf-Man", "A Horse"],
+      "answer": "A Horse"
+    },
+    {
+      "question": "What is the main religion opposed to Shar, Shadowheart’s goddess?",
+      "options": ["Selûne", "Mystra", "Lolth", "Tyr"],
+      "answer": "Selûne"
+    },
+    {
+      "question": "Which companion in Baldurs Gate 3 is the first one you encounter?",
+      "options": ["Gale", "Shadowheart", "Astarion", "Lae’zel"],
+      "answer": "Lae’zel"
+    },
+    {
+      "question": "Who leads the cult of the Absolute?",
+      "options": ["Ketheric Thorm", "Balthazar", "Orin the Red", "Gortash"],
+      "answer": "Ketheric Thorm"
+    },
+    {
+      "question": "What is the main objective in Dune: Awakening?",
+      "options": [
+        "Become the lord of Arrakeen",
+        "Kill Shai Hulud(The Great Worm)",
+        "Find the Fremen",
+        "Collect enough spice to become immortal"
+      ],
+      "answer": "Find the Fremen"
+    },
+    {
+      "question": "What infernal plane does Karlach originate from?",
+      "options": ["Helheim", "Dis", "Avernus", "Phlegethos"],
+      "answer": "Avernus"
+    },
+    {
+      "question": "Which Baldur’s Gate 3 character can learn the spell ‘Fireball’ from Mystra’s influence?",
+      "options": ["Wyll", "Gale", "Shadowheart", "Astarion"],
+      "answer": "Gale"
+    },
+    {
+      "question": "Who is Orin the Red’s divine parent?",
+      "options": ["Bhaal", "Shar", "Lolth", "Tiamat"],
+      "answer": "Bhaal"
+    },
+    {
+      "question": "What is the name of the device used to control the Elder Brain?",
+      "options": [
+        "The Bard of Baldur",
+        "The Absolute Crown",
+        "The Netherstones",
+        "Illithid Prism"
+      ],
+      "answer": "The Netherstones"
+    },
+    {
+      "question": "What creature type is Minsc’s animal companion Boo?",
+      "options": [
+        "Miniature Giant Space Hamster",
+        "Ferret",
+        "Rat",
+        "Pseudodragon"
+      ],
+      "answer": "Miniature Giant Space Hamster"
+    },
+    {
+      "question": "What is the true nature of the Dream Visitor revealed late in the game?",
+      "options": [
+        "They are the Emperor, an Illithid",
+        "They are a Celestial",
+        "They are an avatar of Shar",
+        "They are Gale’s subconscious"
+      ],
+      "answer": "They are the Emperor, an Illithid"
+    },
+    {
+      "question": "What does the Tadpole grant the player as they use its powers more?",
+      "options": [
+        "Immortality",
+        "Dream Visions",
+        "Illithid Powers",
+        "Dark Gifts"
+      ],
+      "answer": "Illithid Powers"
+    },
+    {
+      "question": "What is the name of the outer god responsible for the Scarlet Rot in Elden Ring?",
+      "options": [
+        "The Outer God of Rot",
+        "The Formless Rot",
+        "The Frenzied Rot",
+        "The Greater Rot"
+      ],
+      "answer": "The Outer God of Rot"
+    },
+    {
+      "question": "Which demigod is known as the 'Blade of Miquella'?",
+      "options": ["Malina", "Radahn", "Ranni", "Malenia"],
+      "answer": "Malenia"
+    },
+    {
+      "question": "What is the name of the spectral horse used by the Tarnished?",
+      "options": ["Rex", "ShadowFax", "Torrent", "Specter"],
+      "answer": "Torrent"
+    },
+    {
+      "question": "Which rune is required to unlock the Age of Stars ending?",
+      "options": [
+        "Dark Moon Ring",
+        "Rune of Death",
+        "Rune of Perfect Order",
+        "Mending Rune of the Fell Curse"
+      ],
+      "answer": "Dark Moon Ring"
+    },
+    {
+      "question": "Who is Ranni’s mother in Elden Ring?",
+      "options": ["Renalla", "Marika", "Melina", "Sellen"],
+      "answer": "Renalla"
+    },
+    {
+      "question": "What is the name of the area where General Radahn is fought?",
+      "options": [
+        "First steps",
+        "Redmane Castle",
+        "Wailing Dunes",
+        "Altus Plateau"
+      ],
+      "answer": "Wailing Dunes"
+    },
+    {
+      "question": "Who is Maliketh shadow-bound to?",
+      "options": ["Margoth", "Melina", "Queen Marika", "The Black Knives"],
+      "answer": "Queen Marika"
+    },
+    {
+      "question": "Which of these endings aligns the Tarnished with the Frenzied Flame?",
+      "options": [
+        "Lord of Chaos",
+        "Age of Duskborn",
+        "Age of Order",
+        "Age of Stars"
+      ],
+      "answer": "Lord of Chaos"
+    },
+    {
+      "question": "What is the true identity of the character known as the Two Fingers’ spokesperson in Roundtable Hold?",
+      "options": ["Enia", "Miriel", "D", "Gideon Ofnir"],
+      "answer": "Enia"
+    },
+    {
+      "question": "Which boss drops the Remembrance of the Black Blade?",
+      "options": ["Morgoth", "Maliketh", "Radahn", "Malenia"],
+      "answer": "Maliketh"
+    },
+    {
+      "question": "What is the name of the phenomenon that causes the dead to return as BTs in Death Stranding?",
+      "options": [
+        "Death Stranding",
+        "Conjunction of the stars",
+        "Chiral Crystals",
+        "Timefall"
+      ],
+      "answer": "Death Stranding"
+    },
+    {
+      "question": "What is the name of the baby device Sam carries that allows him to sense BTs?",
+      "options": ["Chest pod", "Bridge Baby", "Soul Link", "Echo Unit"],
+      "answer": "Bridge Baby"
+    },
+    {
+      "question": "Who is the true identity of the masked character known as Higgs?",
+      "options": ["Strand", "Amelie", "Clifford Unger", "Higgs Monaghan"],
+      "answer": "Higgs Monaghan"
+    },
+    {
+      "question": "What company does Sam Porter Bridges work for in Death Stranding?",
+      "options": ["Bridges", "Fragile Express", "Porter Corp", "UCA Logistics"],
+      "answer": "Bridges"
+    },
+    {
+      "question": "Who composed the majority of the soundtrack for Death Stranding?",
+      "options": [
+        "Loud Roar",
+        "Ludvig Forssell",
+        "Hans Zimmer",
+        "Yoji Shinkawa"
+      ],
+      "answer": "Ludvig Forssell"
+    }
+  ]
+}
